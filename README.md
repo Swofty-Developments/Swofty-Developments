@@ -47,11 +47,3 @@ class Swofty extends Programmer {
 
 <br />
 <br />
-
-<div align="center">
-	❄️ add me
-	<br />
-	<br />
-	<img src="https://cdn.discordapp.com/attachments/993831002587807785/993894861331759104/Untitled.png">
-	<img src="https://github-readme-stats.vercel.app/api?username=Swofty-Developments&theme=tokyonight">
-</div>
