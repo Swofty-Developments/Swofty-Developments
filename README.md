@@ -1,16 +1,14 @@
 <div align="center">
 	<img src="https://github.com/Swofty-Developments/Swofty-Developments/blob/main/swofty_banner_large.png?raw=true" />
 	<h4>My only discord is 'swofty', anyone else is fake.</i>
-	<h6>~ <i>long-time programmer, owner of atlasmc, and student. ❄️</i> ~</h6>
+	<h6>~ <i>long-time programmer, swe @ lyra technologies, and student. ❄️</i> ~</h6>
 	<!-- badges
 	<img src="https://visitor-badge.glitch.me/badge?page_id=yukisnow0.yukisnow0" /> -->
 </div>
 
 <hr />
 
-Hey! I'm [Swofty](https://github.com/Swofty-Developments), an avid Java / C++ programmer with tons of real-world experience. Although most knowledgeable in Java and C++ I am also familiar with PHP, Python, JS, Ruby, and C#.
-
-I owned the former [Atlas Network](https://discord.swofty.net) (9k [discord](https://discord.swofty.net) members), where I managed and innovated alongside a development team of 8 - We have had over 150 thousand unique players log in and our codebase contains over 1 million LOC. Nowadays I'm a part of the Open Source community alongside studying at Monash University! Check out my pinned repositories below to see what I've been up to.
+Hey! I'm [Yakov](https://github.com/Swofty-Developments), an avid Java / Rust programmer currently working as a SWE @ Lyra Technologies. Although most knowledgeable in Java and C++ I am also familiar with C++, OCaml, Python, and JS. I currently operate various Open Source repositories, and maintain a developer community on [discord](https://discord.swofty.net) with 10,000 members, along with studying at Monash University! Check out my pinned repositories below to see what I've been up to.
 
 <br />
 
@@ -18,13 +16,13 @@ I owned the former [Atlas Network](https://discord.swofty.net) (9k [discord](htt
 ```js
 class Swofty extends Programmer {
 	pronouns = "he / him";
-	languages = [Java, C++, CSharp, Python, Ruby]; // order from most used to least
+	languages = [Java, Rust, C++, OCaml]; // order from most used to least
 		
 	constructor() {
 		super("Java"); // programmer constructor takes a main language parameter
 		
-		// dm me "Swofty"
-		this.comissions = true;
+		// dm me "swofty"
+		this.comissions = false;
 	}
 	
 	greet() {
@@ -41,7 +39,7 @@ class Swofty extends Programmer {
 	</div>
 	<div align="right">
 		my current projects<br/>
-		<i>Hypixel SkyBlock Recreation, Open Source</i>
+		<i>Hypixel Recreation, Open Source</i>
 	</div>
 </div>
 
