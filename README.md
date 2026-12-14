@@ -1,23 +1,20 @@
 <div align="center">
 	<img src="https://github.com/Swofty-Developments/Swofty-Developments/blob/main/swofty_banner_large.png?raw=true" />
 	<h4>My only discord is 'swofty', anyone else is fake.</i>
-	<h6>~ <i>long-time programmer, swe @ lyra technologies, and student. ❄️</i> ~</h6>
+	<h6>~ <i>long-time programmer, swe, and student. ❄️</i> ~</h6>
 	<!-- badges
 	<img src="https://visitor-badge.glitch.me/badge?page_id=yukisnow0.yukisnow0" /> -->
 </div>
 
 <hr />
 
-Hey! I'm [Yakov](https://github.com/Swofty-Developments), an avid Java / Rust programmer currently working as a SWE @ Lyra Technologies. Although most knowledgeable in Java and C++ I am also familiar with C++, OCaml, Python, and JS. I currently operate various Open Source repositories, and maintain a developer community on [discord](https://discord.swofty.net) with 10,000 members, along with studying at Monash University! Check out my pinned repositories below to see what I've been up to.
+Hey! I'm [Yakov](https://github.com/Swofty-Developments), an avid Open Source developer currently working mostly on [Swofty Launcher](https://launcher.swofty.net/). Although most knowledgeable in Java and C++ I am also familiar with Rust, Python, and JS. I currently operate various Open Source repositories, and maintain a developer community on [discord](https://discord.swofty.net) with 20,000 members, along with studying at Monash University! Check out my pinned repositories below to see what I've been up to.
 
 <br />
 
 ### <img align="right" src="https://i.ytimg.com/vi/_h038UvLsFg/maxresdefault.jpg" width="480" height="360" />
 ```js
 class Swofty extends Programmer {
-	pronouns = "he / him";
-	languages = [Java, Rust, C++, OCaml]; // order from most used to least
-		
 	constructor() {
 		super("Java"); // programmer constructor takes a main language parameter
 		
@@ -39,6 +36,7 @@ class Swofty extends Programmer {
 	</div>
 	<div align="right">
 		my current projects<br/>
+		<i>Swofty Launcher</i>
 		<i>Hypixel Recreation, Open Source</i>
 	</div>
 </div>
